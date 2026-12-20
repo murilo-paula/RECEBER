@@ -1,0 +1,14 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_USER: receber
+      POSTGRES_PASSWORD: receber
+      POSTGRES_DB: receber
+    ports:
+      - "5433:5432"
+    volumes:
+      - receber_pgdata:/var/lib/postgresql/data
+
+volumes:
+  receber_pgdata:
